@@ -1,0 +1,10 @@
+/*
+ * global.c
+ *
+ *  Created on: Nov 13, 2025
+ *      Author: hi
+ */
+
+extern uint8_t temp = 0;
+extern uint8_t index_buffer = 0;
+extern uint8_t buffer_flag = 0;

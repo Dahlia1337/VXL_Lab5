@@ -1,0 +1,30 @@
+/*
+ * fsm_command.h
+ *
+ *  Created on: Nov 13, 2025
+ *      Author: hi
+ */
+
+#ifndef INC_FSM_COMMAND_H_
+#define INC_FSM_COMMAND_H_
+
+#include "global.h"
+
+#define CMD_NONE 0  // No command
+#define CMD_RST  1 	// RST
+#define CMD_OK   2	// OK
+
+#define STATE_IDLE		0  	// wait command !RST#
+#define STATE_WAIT_OK	1	// wait command !OK#
+
+static Uart_State_TypeDef uart_state = STATE_IDLE;
+static uint32_t timer_start = 0;
+static uint32_t adc_value = 0;
+char tx_buffer[20];
+
+
+void command_parser_fsm();
+
+void uart_communiation_fsm();
+
+#endif /* INC_FSM_COMMAND_H_ */

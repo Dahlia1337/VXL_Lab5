@@ -1,0 +1,16 @@
+/*
+ * global.h
+ *
+ *  Created on: Nov 13, 2025
+ *      Author: hi
+ */
+
+#ifndef INC_GLOBAL_H_
+#define INC_GLOBAL_H_
+
+uint8_t temp;
+uint8_t buffer[MAX_BUFFER_SIZE];
+uint8_t index_buffer;
+uint8_t buffer_flag;
+
+#endif /* INC_GLOBAL_H_ */

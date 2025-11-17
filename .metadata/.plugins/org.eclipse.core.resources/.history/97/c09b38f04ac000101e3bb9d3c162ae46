@@ -1,0 +1,17 @@
+/*
+ * fsm_command.h
+ *
+ *  Created on: Nov 13, 2025
+ *      Author: hi
+ */
+
+#ifndef INC_FSM_COMMAND_H_
+#define INC_FSM_COMMAND_H_
+
+#include "global.h"
+
+void command_parser_fsm();
+
+void uart_communiation_fsm();
+
+#endif /* INC_FSM_COMMAND_H_ */

@@ -1,0 +1,29 @@
+/*
+ * global.h
+ *
+ *  Created on: Nov 13, 2025
+ *      Author: hi
+ */
+
+#ifndef INC_GLOBAL_H_
+#define INC_GLOBAL_H_
+
+#include "main.h"
+#include "fsm.h"
+
+#define CMD_NONE 0  // No command
+#define CMD_RST  1 	// RST
+#define CMD_OK   2	// OK
+
+
+
+extern uint8_t temp;
+extern uint8_t buffer[MAX_BUFFER_SIZE];
+extern uint8_t index_buffer;
+extern uint8_t buffer_flag;
+
+extern int command_flag;
+
+
+
+#endif /* INC_GLOBAL_H_ */

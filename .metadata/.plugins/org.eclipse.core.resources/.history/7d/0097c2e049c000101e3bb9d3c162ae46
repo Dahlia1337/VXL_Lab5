@@ -1,0 +1,32 @@
+/*
+ * fsm_command.c
+ *
+ *  Created on: Nov 13, 2025
+ *      Author: hi
+ */
+
+#include "fsm.h"
+
+void command_parser_fsm()
+{
+    if (index_buffer >= 5 &&
+        buffer[index_buffer - 5] == '!' &&
+        buffer[index_buffer - 4] == 'R' &&
+        buffer[index_buffer - 3] == 'S' &&
+        buffer[index_buffer - 2] == 'T' &&
+        buffer[index_buffer - 1] == '#')
+    {
+        command_flag = CMD_RST;
+    }
+
+    else if (index_buffer >= 4 &&
+             buffer[index_buffer - 4] == '!' &&
+             buffer[index_buffer - 3] == 'O' &&
+             buffer[index_buffer - 2] == 'K' &&
+             buffer[index_buffer - 1] == '#')
+    {
+        command_flag = CMD_OK;
+    }
+};
+
+void uart_communiation_fsm();

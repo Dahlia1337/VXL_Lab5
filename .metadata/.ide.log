@@ -1,0 +1,1515 @@
+2025-11-12 22:10:54,563 [INFO] Activator:177 - 
+
+
+2025-11-12 22:10:54,566 [INFO] Activator:178 - !SESSION log4j initialized
+2025-11-12 22:11:01,916 [INFO] McuFinderGlobals:39 - Set McuFinder mode to 2 (CubeIDE integrated)
+2025-11-12 22:11:04,015 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111
+2025-11-12 22:11:04,029 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/
+2025-11-12 22:11:04,034 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/boardmanager/
+2025-11-12 22:11:04,035 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,035 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,038 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,046 [INFO] DbMcusAds:119 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,048 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,050 [INFO] DbMcusJson:64 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,051 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,053 [INFO] DbBoardsJson:57 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,056 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-12 22:11:04,060 [INFO] DbExamplesSqlite:767 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,188 [INFO] RulesReader:57 - Compatibility file has been processed (242 Rules)
+2025-11-12 22:11:04,303 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/
+2025-11-12 22:11:04,305 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/boardmanager/
+2025-11-12 22:11:04,305 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,306 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,306 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,306 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,306 [INFO] DbMcusAds:119 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,306 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,306 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,307 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,307 [INFO] DbMcusJson:64 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,307 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,307 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,307 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,308 [INFO] DbBoardsJson:57 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,308 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,308 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,308 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-12 22:11:04,308 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,308 [INFO] DbExamplesSqlite:767 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,386 [INFO] MainPanel:214 - HeapMemory: 268435456
+2025-11-12 22:11:04,476 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/
+2025-11-12 22:11:04,476 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/boardmanager/
+2025-11-12 22:11:04,477 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,477 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,477 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-12 22:11:04,477 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,478 [INFO] DbMcusAds:119 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,478 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,478 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,478 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,478 [INFO] DbMcusJson:64 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,478 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,478 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,478 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,479 [INFO] DbBoardsJson:57 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,479 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,479 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,479 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-12 22:11:04,479 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-12 22:11:04,479 [INFO] DbExamplesSqlite:767 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-12 22:11:04,503 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111
+2025-11-12 22:11:04,505 [INFO] PluginManage:188 - Search for loadable plugins [exclusion list=, ]
+2025-11-12 22:11:04,507 [INFO] PluginManage:302 - Check plugin analytics
+2025-11-12 22:11:09,254 [INFO] AnalyticsPlugin:257 - Accepted Software Licenses: 
+2025-11-12 22:11:09,255 [INFO] AnalyticsPlugin:259 - Accepted CMSIS Pack Licenses: 
+2025-11-12 22:11:09,255 [INFO] AnalyticsPlugin:261 - Accepted Firmware Licenses: 
+2025-11-12 22:11:09,256 [INFO] PluginManage:352 - Loaded plugin analytics (category:tool,tabindex:-1)
+2025-11-12 22:11:09,256 [INFO] PluginManage:302 - Check plugin clock
+2025-11-12 22:11:09,271 [INFO] PluginManage:352 - Loaded plugin clock (category:base,tabindex:2)
+2025-11-12 22:11:09,271 [INFO] PluginManage:302 - Check plugin ddr
+2025-11-12 22:11:09,274 [INFO] PluginManage:352 - Loaded plugin ddr (category:tool,tabindex:6)
+2025-11-12 22:11:09,274 [INFO] PluginManage:302 - Check plugin filemanager
+2025-11-12 22:11:09,434 [INFO] PluginManage:352 - Loaded plugin filemanager (category:base,tabindex:10)
+2025-11-12 22:11:09,435 [INFO] PluginManage:302 - Check plugin ipmanager
+2025-11-12 22:11:09,445 [INFO] PluginManage:352 - Loaded plugin ipmanager (category:base,tabindex:5)
+2025-11-12 22:11:09,445 [INFO] PluginManage:302 - Check plugin pinoutandconfiguration
+2025-11-12 22:11:09,457 [INFO] PluginManage:352 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2025-11-12 22:11:09,457 [INFO] PluginManage:302 - Check plugin pinoutconfig
+2025-11-12 22:11:09,502 [INFO] PluginManage:352 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2025-11-12 22:11:09,502 [INFO] PluginManage:302 - Check plugin power
+2025-11-12 22:11:09,516 [INFO] PluginManage:352 - Loaded plugin power (category:power,tabindex:4)
+2025-11-12 22:11:09,516 [INFO] PluginManage:302 - Check plugin projectmanager
+2025-11-12 22:11:09,545 [INFO] PluginManage:352 - Loaded plugin projectmanager (category:projectmanager,tabindex:3)
+2025-11-12 22:11:09,545 [INFO] PluginManage:302 - Check plugin thirdparty
+2025-11-12 22:11:09,712 [WARN] IntegrityCheckThread:78 - waiting for thirdparty lock release [integrity check]
+2025-11-12 22:11:09,713 [INFO] IntegrityCheckThread:80 - entering critical section [integrity check]
+2025-11-12 22:11:09,713 [INFO] PluginManage:352 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2025-11-12 22:11:09,714 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [1/15]
+2025-11-12 22:11:09,714 [INFO] PluginManage:302 - Check plugin tools
+2025-11-12 22:11:09,717 [INFO] PluginManage:352 - Loaded plugin tools (category:base,tabindex:7)
+2025-11-12 22:11:09,717 [INFO] PluginManage:302 - Check plugin tutovideos
+2025-11-12 22:11:10,001 [INFO] PluginManage:352 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2025-11-12 22:11:10,002 [INFO] PluginManage:302 - Check plugin updater
+2025-11-12 22:11:10,019 [INFO] PluginManage:352 - Loaded plugin updater (category:base,tabindex:12)
+2025-11-12 22:11:10,019 [INFO] PluginManage:275 - PluginManage : Loaded plugins [13]
+2025-11-12 22:11:10,260 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-12 22:11:10,434 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,434 [INFO] PluginManager:213 - loadIPPluginJar : add adc
+2025-11-12 22:11:10,438 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,438 [INFO] PluginManager:213 - loadIPPluginJar : add aes
+2025-11-12 22:11:10,442 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,442 [INFO] PluginManager:213 - loadIPPluginJar : add can
+2025-11-12 22:11:10,445 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,445 [INFO] PluginManager:213 - loadIPPluginJar : add comp
+2025-11-12 22:11:10,448 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,448 [INFO] PluginManager:213 - loadIPPluginJar : add cryp
+2025-11-12 22:11:10,452 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,452 [INFO] PluginManager:213 - loadIPPluginJar : add dfsdm
+2025-11-12 22:11:10,459 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,460 [INFO] PluginManager:213 - loadIPPluginJar : add dma
+2025-11-12 22:11:10,465 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,465 [INFO] PluginManager:213 - loadIPPluginJar : add dma3
+2025-11-12 22:11:10,467 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,468 [INFO] PluginManager:213 - loadIPPluginJar : add fatfs
+2025-11-12 22:11:10,474 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,475 [INFO] PluginManager:213 - loadIPPluginJar : add fmc
+2025-11-12 22:11:10,481 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,482 [INFO] PluginManager:213 - loadIPPluginJar : add freertos
+2025-11-12 22:11:10,486 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,486 [INFO] PluginManager:213 - loadIPPluginJar : add genericplugin
+2025-11-12 22:11:10,488 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,488 [INFO] PluginManager:213 - loadIPPluginJar : add gfxmmu
+2025-11-12 22:11:10,497 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,497 [INFO] PluginManager:213 - loadIPPluginJar : add gic
+2025-11-12 22:11:10,502 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,503 [INFO] PluginManager:213 - loadIPPluginJar : add gpio
+2025-11-12 22:11:10,506 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,506 [INFO] PluginManager:213 - loadIPPluginJar : add gtzc
+2025-11-12 22:11:10,510 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,510 [INFO] PluginManager:213 - loadIPPluginJar : add hash
+2025-11-12 22:11:10,514 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,514 [INFO] PluginManager:213 - loadIPPluginJar : add i2c
+2025-11-12 22:11:10,518 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,518 [INFO] PluginManager:213 - loadIPPluginJar : add i2s
+2025-11-12 22:11:10,522 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,522 [INFO] PluginManager:213 - loadIPPluginJar : add ipddr
+2025-11-12 22:11:10,532 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,532 [INFO] PluginManager:213 - loadIPPluginJar : add linkedlist
+2025-11-12 22:11:10,536 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,536 [INFO] PluginManager:213 - loadIPPluginJar : add lorawan
+2025-11-12 22:11:10,538 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,538 [INFO] PluginManager:213 - loadIPPluginJar : add ltdc
+2025-11-12 22:11:10,544 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,544 [INFO] PluginManager:213 - loadIPPluginJar : add mdma
+2025-11-12 22:11:10,549 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,549 [INFO] PluginManager:213 - loadIPPluginJar : add nvic
+2025-11-12 22:11:10,554 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,554 [INFO] PluginManager:213 - loadIPPluginJar : add opamp
+2025-11-12 22:11:10,558 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,558 [INFO] PluginManager:213 - loadIPPluginJar : add openamp
+2025-11-12 22:11:10,563 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,563 [INFO] PluginManager:213 - loadIPPluginJar : add pdm2pcm
+2025-11-12 22:11:10,572 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,577 [INFO] PluginManager:213 - loadIPPluginJar : add plateformsettings
+2025-11-12 22:11:10,580 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,580 [INFO] PluginManager:213 - loadIPPluginJar : add quadspi
+2025-11-12 22:11:10,585 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,585 [INFO] PluginManager:213 - loadIPPluginJar : add resmgrutility
+2025-11-12 22:11:10,589 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,589 [INFO] PluginManager:213 - loadIPPluginJar : add sai
+2025-11-12 22:11:10,593 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,593 [INFO] PluginManager:213 - loadIPPluginJar : add spi
+2025-11-12 22:11:10,600 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,600 [INFO] PluginManager:213 - loadIPPluginJar : add stm32_wpan
+2025-11-12 22:11:10,602 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,603 [INFO] PluginManager:213 - loadIPPluginJar : add tim
+2025-11-12 22:11:10,608 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,609 [INFO] PluginManager:213 - loadIPPluginJar : add touchsensing
+2025-11-12 22:11:10,611 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,612 [INFO] PluginManager:213 - loadIPPluginJar : add tracer_emb
+2025-11-12 22:11:10,614 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,615 [INFO] PluginManager:213 - loadIPPluginJar : add ts
+2025-11-12 22:11:10,617 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,617 [INFO] PluginManager:213 - loadIPPluginJar : add tsc
+2025-11-12 22:11:10,619 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,620 [INFO] PluginManager:213 - loadIPPluginJar : add ucpd
+2025-11-12 22:11:10,624 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,624 [INFO] PluginManager:213 - loadIPPluginJar : add usart
+2025-11-12 22:11:10,627 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:11:10,628 [INFO] PluginManager:213 - loadIPPluginJar : add usbx
+2025-11-12 22:11:11,017 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-12 22:11:11,169 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-12 22:11:11,175 [INFO] DbMcusAds:47 - JSON generation date=Mon Nov 10 17:43:01 ICT 2025 (1762771381096)
+2025-11-12 22:11:11,176 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-12 22:11:11,222 [WARN] DetailPanel:314 - Failed to get advertising image, set to default
+2025-11-12 22:11:11,412 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-12 22:11:11,415 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-12 22:11:11,415 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-12 22:11:11,416 [WARN] DetailPanel:314 - Failed to get advertising image, set to default
+2025-11-12 22:11:11,417 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-12 22:11:11,519 [ERROR] Updater:1075 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2025-11-12 22:11:11,523 [INFO] Updater:1012 - Updater Version found : 6.3.0
+2025-11-12 22:11:11,549 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111
+2025-11-12 22:11:12,717 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [2/15]
+2025-11-12 22:11:12,909 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-12 22:11:12,910 [INFO] MainUpdater:265 - Updater Check For Update Now.
+2025-11-12 22:11:12,910 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-12 22:11:13,127 [INFO] CheckServerUpdateThread:112 - End of CheckServer Thread
+2025-11-12 22:11:13,140 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-12 22:11:13,143 [INFO] McuFinderGlobals:52 - Set McuFinderConnectedMode to true
+2025-11-12 22:11:13,443 [INFO] ServerAccessManage:362 - Download File mcusAds.json._tmp_
+2025-11-12 22:11:13,569 [INFO] LoadUrlFilesThread:145 - End of LoadUrlFiles Thread
+2025-11-12 22:11:14,709 [INFO] ServerAccessManage:362 - Download File mcusDocs.json._tmp_
+2025-11-12 22:11:15,730 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:15,730 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [1/15]
+2025-11-12 22:11:15,986 [INFO] LoadUrlFilesThread:145 - End of LoadUrlFiles Thread
+2025-11-12 22:11:16,292 [INFO] ServerAccessManage:362 - Download File mcusFeaturesAndDescription.json._tmp_
+2025-11-12 22:11:18,732 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:18,732 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [2/15]
+2025-11-12 22:11:21,747 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:21,747 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [3/15]
+2025-11-12 22:11:24,751 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:24,751 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [4/15]
+2025-11-12 22:11:27,760 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:27,760 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [5/15]
+2025-11-12 22:11:30,768 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:30,768 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [6/15]
+2025-11-12 22:11:33,777 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:33,777 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [7/15]
+2025-11-12 22:11:35,101 [INFO] LoadUrlFilesThread:145 - End of LoadUrlFiles Thread
+2025-11-12 22:11:35,454 [INFO] ServerAccessManage:362 - Download File boardsDocs.json._tmp_
+2025-11-12 22:11:35,696 [INFO] LoadUrlFilesThread:145 - End of LoadUrlFiles Thread
+2025-11-12 22:11:36,000 [INFO] ServerAccessManage:362 - Download File boards.json._tmp_
+2025-11-12 22:11:36,785 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:36,785 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [8/15]
+2025-11-12 22:11:36,901 [INFO] LoadUrlFilesThread:145 - End of LoadUrlFiles Thread
+2025-11-12 22:11:39,623 [INFO] ServerAccessManage:362 - Download File cube-finder-db.zip
+2025-11-12 22:11:39,786 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:39,786 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [9/15]
+2025-11-12 22:11:42,799 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:42,799 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [10/15]
+2025-11-12 22:11:45,809 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:45,809 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [11/15]
+2025-11-12 22:11:48,815 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:48,815 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [12/15]
+2025-11-12 22:11:51,817 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:51,817 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [13/15]
+2025-11-12 22:11:54,825 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:54,825 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [14/15]
+2025-11-12 22:11:57,832 [WARN] MainUpdater:1122 - Updater busy. Cannot search thirdparties
+2025-11-12 22:11:57,832 [INFO] ThirdPartyUpdaterWithRetryManager:92 - Updater plugin is busy. [15/15]
+2025-11-12 22:11:57,833 [ERROR] IntegrityCheckThread:124 - Cannot retrieve database content from updater: error -1
+2025-11-12 22:11:57,833 [INFO] ThirdParty:915 - Integrity check success = false
+2025-11-12 22:11:57,833 [INFO] IntegrityCheckThread:94 - exiting critical section [integrity check]
+2025-11-12 22:11:57,833 [INFO] IntegrityCheckThread:97 - End integrity checks thread
+2025-11-12 22:12:05,579 [INFO] RetryExec:97 - I/O exception (org.apache.http.NoHttpResponseException) caught when processing request to {s}->https://sw-center.st.com:443: The target server failed to respond
+2025-11-12 22:12:05,583 [INFO] RetryExec:113 - Retrying request to {s}->https://sw-center.st.com:443
+2025-11-12 22:25:12,083 [ERROR] ServerAccessManage:426 - IOException during http download : Connection reset
+2025-11-12 22:25:12,088 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] javax.net.ssl.SSLException: Connection reset
+2025-11-12 22:25:12,088 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:127)
+2025-11-12 22:25:12,093 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:349)
+2025-11-12 22:25:12,098 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:292)
+2025-11-12 22:25:12,098 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:287)
+2025-11-12 22:25:12,103 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:144)
+2025-11-12 22:25:12,108 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLSocketImpl.decode(SSLSocketImpl.java:1411)
+2025-11-12 22:25:12,113 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLSocketImpl.readApplicationRecord(SSLSocketImpl.java:1376)
+2025-11-12 22:25:12,118 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLSocketImpl$AppInputStream.read(SSLSocketImpl.java:963)
+2025-11-12 22:25:12,123 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:290)
+2025-11-12 22:25:12,123 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:351)
+2025-11-12 22:25:12,128 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.net.www.MeteredStream.read(MeteredStream.java:134)
+2025-11-12 22:25:12,133 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:133)
+2025-11-12 22:25:12,138 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.net.www.protocol.http.HttpURLConnection$HttpInputStream.read(HttpURLConnection.java:3510)
+2025-11-12 22:25:12,143 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.io.BufferedInputStream.read1(BufferedInputStream.java:290)
+2025-11-12 22:25:12,148 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.io.BufferedInputStream.read(BufferedInputStream.java:351)
+2025-11-12 22:25:12,153 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:107)
+2025-11-12 22:25:12,173 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at com.st.microxplorer.plugins.updater.engine.ServerAccessManage.readHttpFile(ServerAccessManage.java:381)
+2025-11-12 22:25:12,183 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at com.st.microxplorer.plugins.updater.engine.LoadUrlFilesThread.loadAllFiles(LoadUrlFilesThread.java:500)
+2025-11-12 22:25:12,188 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at com.st.microxplorer.plugins.updater.engine.LoadUrlFilesThread.downloadUrlFiles(LoadUrlFilesThread.java:205)
+2025-11-12 22:25:12,193 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at com.st.microxplorer.plugins.updater.engine.LoadUrlFilesThread.run(LoadUrlFilesThread.java:137)
+2025-11-12 22:25:12,198 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	Suppressed: java.net.SocketException: Connection reset by peer: socket write error
+2025-11-12 22:25:12,203 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 		at java.base/java.net.SocketOutputStream.socketWrite0(Native Method)
+2025-11-12 22:25:12,203 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 		at java.base/java.net.SocketOutputStream.socketWrite(SocketOutputStream.java:110)
+2025-11-12 22:25:12,208 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 		at java.base/java.net.SocketOutputStream.write(SocketOutputStream.java:150)
+2025-11-12 22:25:12,228 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 		at java.base/sun.security.ssl.SSLSocketOutputRecord.encodeAlert(SSLSocketOutputRecord.java:81)
+2025-11-12 22:25:12,238 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 		at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:380)
+2025-11-12 22:25:12,238 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 		... 18 more
+2025-11-12 22:25:12,243 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] Caused by: java.net.SocketException: Connection reset
+2025-11-12 22:25:12,248 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:186)
+2025-11-12 22:25:12,253 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:140)
+2025-11-12 22:25:12,261 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLSocketInputRecord.read(SSLSocketInputRecord.java:478)
+2025-11-12 22:25:12,263 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLSocketInputRecord.readFully(SSLSocketInputRecord.java:461)
+2025-11-12 22:25:12,301 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLSocketInputRecord.decodeInputRecord(SSLSocketInputRecord.java:243)
+2025-11-12 22:25:12,308 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLSocketInputRecord.decode(SSLSocketInputRecord.java:181)
+2025-11-12 22:25:12,311 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:110)
+2025-11-12 22:25:12,313 [ERROR] LogOutputStream:74 - [STDERR_REDIRECT] 	... 15 more
+2025-11-12 22:25:12,318 [ERROR] ServerAccessManage:531 - Problem during Download of File : cube-finder-db.zip.
+2025-11-12 22:25:12,350 [ERROR] ServerAccessManage:1031 - Warning during Server Connexion :  Unknown host sw-center.st.com
+2025-11-12 22:25:21,211 [INFO] LoadUrlFilesThread:145 - End of LoadUrlFiles Thread
+2025-11-12 22:25:22,591 [INFO] DbMcusAds:47 - JSON generation date=Mon Nov 10 17:43:01 ICT 2025 (1762771381096)
+2025-11-12 22:25:22,625 [INFO] DbMcusDocs:143 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-12 22:25:22,627 [INFO] DbMcusXml:100 - Load MCU database from C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/families.xml
+2025-11-12 22:25:25,103 [INFO] DbMcusJson:93 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-12 22:25:27,169 [INFO] DbMcus:175 - Found 1951 MCUs (1903 are supported by CubeMX, 1914 are visible in CubeMX)
+2025-11-12 22:25:27,170 [INFO] ApiDb:251 - Load user favorites file C:\Users\hi/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-11-12 22:25:27,171 [INFO] ApiDb:255 - User favorites MCUs=[]
+2025-11-12 22:25:27,171 [INFO] DbMcus:187 - Set 0 / 0 favorites MCUs
+2025-11-12 22:25:28,971 [INFO] DbMcusDocs:79 - Found 682 MCUs documents
+2025-11-12 22:25:28,976 [INFO] ApiDb:276 - Save user favorites file C:\Users\hi/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-11-12 22:25:28,976 [INFO] ApiDb:280 - User favorites MCUs=[]
+2025-11-12 22:25:28,977 [INFO] DbMcusXml:100 - Load MCU database from C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/families.xml
+2025-11-12 22:25:30,867 [INFO] DbMcusJson:93 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-12 22:25:32,028 [INFO] DbMcus:175 - Found 1951 MCUs (1903 are supported by CubeMX, 1914 are visible in CubeMX)
+2025-11-12 22:25:32,028 [INFO] ApiDb:251 - Load user favorites file C:\Users\hi/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-11-12 22:25:32,028 [INFO] ApiDb:255 - User favorites MCUs=[]
+2025-11-12 22:25:32,028 [INFO] DbMcus:187 - Set 0 / 0 favorites MCUs
+2025-11-12 22:25:32,028 [INFO] DbBoardsDocs:143 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-12 22:25:32,044 [INFO] DbBoardsPdsc:90 - Found 25 items
+2025-11-12 22:25:32,044 [INFO] DbBoardsPdsc:90 - Found 9 items
+2025-11-12 22:25:32,044 [INFO] DbBoardsPdsc:90 - Found 33 items
+2025-11-12 22:25:32,060 [INFO] DbBoardsPdsc:90 - Found 1 items
+2025-11-12 22:25:32,060 [INFO] DbBoardsPdsc:90 - Found 48 items
+2025-11-12 22:25:32,075 [INFO] DbBoardsPdsc:90 - Found 43 items
+2025-11-12 22:25:32,075 [INFO] DbBoardsPdsc:90 - Found 2 items
+2025-11-12 22:25:32,075 [INFO] DbBoardsPdsc:90 - Found 5 items
+2025-11-12 22:25:32,075 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (CS42L51-CNZ), n=1
+2025-11-12 22:25:32,075 [WARN] DbBoardsPdsc:254 - Board STM32H735G-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (WM8994ECS/R), n=1
+2025-11-12 22:25:32,091 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Audio, name=, username=Multi-Channel Audio Codec (CS42L51-CNZ), n=1
+2025-11-12 22:25:32,091 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Meter, name=, username=Power-metering and Temperature-monitoring with sigma-delta modulators, n=1
+2025-11-12 22:25:32,091 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Motor, name=, username=Motor Control, n=1
+2025-11-12 22:25:32,091 [WARN] DbBoardsPdsc:254 - Board STM32U575I-EV: unknown feature type=joystick, name=, username=4-direction joystick with selection button, n=1
+2025-11-12 22:25:32,138 [INFO] DbBoardsJson:86 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-12 22:25:32,153 [INFO] DbBoards:117 - Found 167 boards (163 are supported by CubeMX)
+2025-11-12 22:25:32,153 [INFO] DbBoardsDocs:143 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-12 22:25:32,153 [INFO] DbBoardsDocs:79 - Found 209 boards documents
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board B-L475E-IOT01A2 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board NUCLEO-H743ZI has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board NUCLEO-WL55JC2 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board P-NUCLEO-WB55-Nucleo has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board P-NUCLEO-WB55-USBDongle has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STEVAL-BFA001V1B has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STEVAL-BFA001V2B has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STEVAL-IDP005V1 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STEVAL-IDP005V2 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STEVAL-MKSBOX1V1 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STEVAL-STWINKT1 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STEVAL-STWINKT1B has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32439I-EVAL2 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32F401C-DISCO has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32F769I-DISC1 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32G474E-EVAL1 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32H743I-EVAL2 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32H747I-DISC1 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32H753I-EVAL2 has no document id list !
+2025-11-12 22:25:32,153 [WARN] DbBoards:127 - board STM32L-DISCOVERY has no document id list !
+2025-11-12 22:25:32,357 [ERROR] DbBoards:189 - Image file not found for board B-U585I-IOT02A: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/B-U585I-IOT02A_small.jpg
+2025-11-12 22:25:32,546 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-F413ZH: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-f413zh_small.jpg
+2025-11-12 22:25:32,899 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-L552ZE-Q: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo_l552ze_q_small.jpg
+2025-11-12 22:25:32,900 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-U575ZI-Q: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-u575zi-q_small.jpg
+2025-11-12 22:25:32,900 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-WB15CC: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-wb15cc_small.jpg
+2025-11-12 22:25:32,901 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-WB55RG: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-wb55rg_small.jpg
+2025-11-12 22:25:35,763 [INFO] ApiDb:251 - Load user favorites file C:\Users\hi/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2025-11-12 22:25:35,763 [INFO] ApiDb:255 - User favorites Boards=[]
+2025-11-12 22:25:35,763 [INFO] DbBoards:206 - Set 0 / 0 favorites Boards
+2025-11-12 22:25:35,779 [INFO] DbBoardsDocs:79 - Found 418 boards documents
+2025-11-12 22:25:35,779 [INFO] ApiDb:276 - Save user favorites file C:\Users\hi/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2025-11-12 22:25:35,779 [INFO] ApiDb:280 - User favorites Boards=[]
+2025-11-12 22:25:35,789 [INFO] DbBoardsPdsc:90 - Found 25 items
+2025-11-12 22:25:35,791 [INFO] DbBoardsPdsc:90 - Found 9 items
+2025-11-12 22:25:35,798 [INFO] DbBoardsPdsc:90 - Found 33 items
+2025-11-12 22:25:35,800 [INFO] DbBoardsPdsc:90 - Found 1 items
+2025-11-12 22:25:35,809 [INFO] DbBoardsPdsc:90 - Found 48 items
+2025-11-12 22:25:35,812 [INFO] DbBoardsPdsc:90 - Found 43 items
+2025-11-12 22:25:35,812 [INFO] DbBoardsPdsc:90 - Found 2 items
+2025-11-12 22:25:35,812 [INFO] DbBoardsPdsc:90 - Found 5 items
+2025-11-12 22:25:35,828 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (CS42L51-CNZ), n=1
+2025-11-12 22:25:35,828 [WARN] DbBoardsPdsc:254 - Board STM32H735G-DK: unknown feature type=Audio, name=, username=Audio stereo codec with Headphone Amp (WM8994ECS/R), n=1
+2025-11-12 22:25:35,828 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Audio, name=, username=Multi-Channel Audio Codec (CS42L51-CNZ), n=1
+2025-11-12 22:25:35,828 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Meter, name=, username=Power-metering and Temperature-monitoring with sigma-delta modulators, n=1
+2025-11-12 22:25:35,828 [WARN] DbBoardsPdsc:254 - Board STM32H7B3I-EVAL: unknown feature type=Motor, name=, username=Motor Control, n=1
+2025-11-12 22:25:35,828 [WARN] DbBoardsPdsc:254 - Board STM32U575I-EV: unknown feature type=joystick, name=, username=4-direction joystick with selection button, n=1
+2025-11-12 22:25:35,859 [INFO] DbBoardsJson:86 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-12 22:25:35,859 [INFO] DbBoards:117 - Found 167 boards (163 are supported by CubeMX)
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board B-L475E-IOT01A2 has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board NUCLEO-H743ZI has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board NUCLEO-WL55JC2 has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board P-NUCLEO-WB55-Nucleo has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board P-NUCLEO-WB55-USBDongle has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board STEVAL-BFA001V1B has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board STEVAL-BFA001V2B has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board STEVAL-IDP005V1 has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board STEVAL-IDP005V2 has no document id list !
+2025-11-12 22:25:35,859 [WARN] DbBoards:127 - board STEVAL-MKSBOX1V1 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STEVAL-STWINKT1 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STEVAL-STWINKT1B has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32439I-EVAL2 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32F401C-DISCO has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32F769I-DISC1 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32G474E-EVAL1 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32H743I-EVAL2 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32H747I-DISC1 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32H753I-EVAL2 has no document id list !
+2025-11-12 22:25:35,875 [WARN] DbBoards:127 - board STM32L-DISCOVERY has no document id list !
+2025-11-12 22:25:36,031 [ERROR] DbBoards:189 - Image file not found for board B-U585I-IOT02A: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/B-U585I-IOT02A_small.jpg
+2025-11-12 22:25:36,180 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-F413ZH: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-f413zh_small.jpg
+2025-11-12 22:25:36,509 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-L552ZE-Q: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo_l552ze_q_small.jpg
+2025-11-12 22:25:36,509 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-U575ZI-Q: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-u575zi-q_small.jpg
+2025-11-12 22:25:36,509 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-WB15CC: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-wb15cc_small.jpg
+2025-11-12 22:25:36,525 [ERROR] DbBoards:189 - Image file not found for board NUCLEO-WB55RG: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/boards/nucleo-wb55rg_small.jpg
+2025-11-12 22:25:38,129 [INFO] ApiDb:251 - Load user favorites file C:\Users\hi/.stm32cubeide/favorites.boards.txt: 0 item(s)
+2025-11-12 22:25:38,129 [INFO] ApiDb:255 - User favorites Boards=[]
+2025-11-12 22:25:38,129 [INFO] DbBoards:206 - Set 0 / 0 favorites Boards
+2025-11-12 22:25:38,145 [ERROR] TargetSelectorAdapter:232 - Unable to refresh data
+2025-11-12 22:25:38,282 [INFO] McuFinderGlobals:52 - Set McuFinderConnectedMode to false
+2025-11-12 22:25:38,386 [INFO] CrossSelectorPresenter:1330 - Cross Selector saved comparison directory: C:\Users\hi\.stmcufinder\plugins\mcufinder\mcu\cs_comparisons_mx
+2025-11-12 22:25:38,402 [INFO] MultiScanPanel:197 - Auto-refresh data requested => check proxy status ongoing
+2025-11-12 22:25:38,402 [INFO] MultiScanPanel:201 - Proxy status is invalid
+2025-11-12 22:25:38,402 [INFO] FinderPluginLoader:87 - Searching for filters in installed packs
+2025-11-12 22:25:38,968 [WARN] DetailPanel:314 - Failed to get advertising image, set to default
+2025-11-12 22:26:14,957 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-12 22:26:14,957 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-12 22:26:15,067 [INFO] MicroXplorer:448 - Change Database Path : 
+2025-11-12 22:26:15,067 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-12 22:26:15,067 [WARN] ThirdParty:813 - waiting for thirdparty lock release [close project]
+2025-11-12 22:26:15,067 [INFO] ThirdParty:815 - entering critical section [close project]
+2025-11-12 22:26:15,067 [INFO] ThirdParty:825 - exiting critical section [close project]
+2025-11-12 22:26:15,067 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-12 22:26:15,067 [INFO] UtilMem:74 - Begin LoadConfig() Used Memory: 874956808 Bytes (1073741824)
+2025-11-12 22:26:15,067 [INFO] MicroXplorer:448 - Change Database Path : 
+2025-11-12 22:26:15,067 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-12 22:26:15,067 [INFO] OpenFileManager:313 - Change cursor
+2025-11-12 22:26:15,098 [WARN] IntegrityCheckThread:78 - waiting for thirdparty lock release [integrity check]
+2025-11-12 22:26:15,098 [INFO] IntegrityCheckThread:80 - entering critical section [integrity check]
+2025-11-12 22:26:15,458 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENVWB1.1.4.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,520 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.2
+2025-11-12 22:26:15,551 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-SMBUS.2.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,567 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST60.1.0.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,614 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2025-11-12 22:26:15,645 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENV1.5.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,645 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\WES.I-CUBE-Cesium.1.4.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,661 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.7.1.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,739 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.4.0
+2025-11-12 22:26:15,754 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-DISPLAY.3.0.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,770 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2025-11-12 22:26:15,801 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST60.1.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,817 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\emotas.I-CUBE-CANOPEN.1.3.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,817 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.1.0
+2025-11-12 22:26:15,833 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STBOX1.2.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,848 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-SMARTAG2.1.2.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,848 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-FLIGHT1.5.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,879 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-12 22:26:15,879 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-12 22:26:15,879 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-12 22:26:15,879 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-12 22:26:15,879 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-12 22:26:15,895 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2025-11-12 22:26:15,911 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENV1.5.0.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,926 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2025-11-12 22:26:15,926 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Avnet-IOTCONNECT.X-CUBE-iotc-st67-sdk.1.0.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:15,942 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2025-11-12 22:26:15,958 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.8.2
+2025-11-12 22:26:15,989 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE1.7.1.0
+2025-11-12 22:26:15,989 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2025-11-12 22:26:16,004 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.2.0
+2025-11-12 22:26:16,036 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,067 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2025-11-12 22:26:16,098 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SAFEA1.1.2.2
+2025-11-12 22:26:16,129 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2025-11-12 22:26:16,145 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,161 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.0.0
+2025-11-12 22:26:16,161 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2025-11-12 22:26:16,176 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-TCPP.4.2.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,192 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\RealThread.X-CUBE-RT-Thread_Nano.4.1.1.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,208 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2025-11-12 22:26:16,223 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\ITTIA_DB.I-CUBE-ITTIADB.8.9.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,239 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.0.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,254 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.0
+2025-11-12 22:26:16,317 [WARN] PackLoader:238 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2025-11-12 22:26:16,395 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-11-12 22:26:16,504 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.3.0
+2025-11-12 22:26:16,800 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2025-11-12 22:26:16,847 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2025-11-12 22:26:16,863 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Avnet-IotConnect.X-CUBE-IoTC-DA16k-PMOD.1.0.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,878 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2025-11-12 22:26:16,910 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-IPS.3.2.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:16,941 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC12.1.0.0
+2025-11-12 22:26:16,988 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2025-11-12 22:26:17,019 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.1.0
+2025-11-12 22:26:17,019 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-FREERTOS.1.3.1.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,035 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.26.0
+2025-11-12 22:26:17,050 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STAIOTCFT.1.0.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,066 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-DPower.1.3.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,113 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-12 22:26:17,113 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2025-11-12 22:26:17,113 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-12 22:26:17,113 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-12 22:26:17,113 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-12 22:26:17,164 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2025-11-12 22:26:17,196 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-BLEMGR.4.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,227 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-12 22:26:17,227 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-12 22:26:17,227 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2025-11-12 22:26:17,243 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-12 22:26:17,243 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-12 22:26:17,243 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-12 22:26:17,243 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-12 22:26:17,243 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-12 22:26:17,258 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.0.1
+2025-11-12 22:26:17,274 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.25.0
+2025-11-12 22:26:17,274 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\quantropi.X-CUBE-qispace-sdk-base.2.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,305 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2025-11-12 22:26:17,368 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.1.0
+2025-11-12 22:26:17,368 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Cesanta.I-CUBE-Mongoose.7.13.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,414 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2025-11-12 22:26:17,430 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2025-11-12 22:26:17,461 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC7.2.0.0
+2025-11-12 22:26:17,477 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-IPS.3.1.0.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,508 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ALS.1.0.2.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,524 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.1.0.0
+2025-11-12 22:26:17,555 [WARN] PackLoader:238 - Cannot read IP mode file for portGmbH.I-Cube-SoM-uGOAL.1.1.0
+2025-11-12 22:26:17,586 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-TOF1.3.4.3.pdsc: PDSC version is not supported
+2025-11-12 22:26:17,586 [INFO] ThirdParty:915 - Integrity check success = true
+2025-11-12 22:26:17,586 [INFO] IntegrityCheckThread:94 - exiting critical section [integrity check]
+2025-11-12 22:26:17,586 [INFO] IntegrityCheckThread:97 - End integrity checks thread
+2025-11-12 22:26:18,930 [INFO] Context:592 - Trying to add GPIOservice into a context  which must be forbidden
+2025-11-12 22:26:19,180 [INFO] ImportTextPane:167 - (OptionalMessage_ERROR) Unable to find key (Mcu.ThirdPartyNb) in loaded IOC file
+2025-11-12 22:26:19,180 [INFO] ImportTextPane:167 - (OptionalMessage_ERROR) Unable to find key (Mcu.PinsNb) in loaded IOC file
+2025-11-12 22:26:19,180 [INFO] ImportTextPane:167 - (OptionalMessage_ERROR) Unable to find key (Mcu.IPNb) in loaded IOC file
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Extension:PM33A1' from pack STMicroelectronics.X-CUBE-PM33A1.1.0.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC09A1' from pack STMicroelectronics.X-CUBE-NFC9.1.0.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Wireless:BlueNRG-MS' from pack STMicroelectronics.X-CUBE-BLE1.7.1.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Extension:EEPRMA2' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Extension:PGEEZ1' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Extension:EEICA1' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Part:M95' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Part:M95P32' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24256E-F' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24M01E-F' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'PGEEZ1:SPI' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,243 [WARN] ApiManager:304 - Cannot register API 'PGEEZ1:QDSPI' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-12 22:26:19,258 [WARN] ApiManager:304 - Cannot register API 'Board Extension:GNSS1A1' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-12 22:26:19,258 [WARN] ApiManager:304 - Cannot register API 'Board Support:Custom' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-12 22:26:19,258 [WARN] ApiManager:304 - Cannot register API 'Data Exchange:lib_gnss' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-12 22:26:19,258 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC12A1' from pack STMicroelectronics.X-CUBE-NFC12.1.0.0: no header file found
+2025-11-12 22:26:19,258 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC06A1' from pack STMicroelectronics.X-CUBE-NFC6.3.1.0: no header file found
+2025-11-12 22:26:19,258 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC08A1' from pack STMicroelectronics.X-CUBE-NFC6.3.1.0: no header file found
+2025-11-12 22:26:19,274 [INFO] RtosManager:484 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2025-11-12 22:26:19,274 [INFO] RtosManager:484 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2025-11-12 22:26:19,274 [INFO] RtosManager:484 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2025-11-12 22:26:19,274 [INFO] RtosManager:484 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2025-11-12 22:26:19,274 [WARN] ModelIntegratedComponent:181 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Board Extension:STSAFEA1' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA110' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Security:ST_Cryptolib' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Security:MbedTLS' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC04A1' from pack STMicroelectronics.X-CUBE-NFC4.3.0.0: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A1' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A2' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2915A1' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-12 22:26:19,274 [WARN] ApiManager:304 - Cannot register API 'Wireless:STM32WB05N' from pack STMicroelectronics.X-CUBE-WB05N.2.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC07A1' from pack STMicroelectronics.X-CUBE-NFC7.2.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC10A1' from pack STMicroelectronics.X-CUBE-NFC10.1.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Extension:GNSS1A1' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Support:Custom' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Data Exchange:lib_gnss' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Extension:SAFEA1' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Extension:ESE01A1' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA110' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA120' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Security:STM32_Cryptographic' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-12 22:26:19,290 [WARN] ApiManager:304 - Cannot register API 'Security:STSELib' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-12 22:26:19,634 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS01A3' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-12 22:26:19,634 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS02A1' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-12 22:26:19,634 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS4A1' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-12 22:26:19,650 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A1' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-12 22:26:19,650 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A2' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-12 22:26:19,650 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2915A1' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-12 22:26:19,650 [WARN] ApiManager:304 - Cannot register API 'Wireless:BlueNRG-2' from pack STMicroelectronics.X-CUBE-BLE2.3.3.0: no header file found
+2025-11-12 22:26:22,922 [INFO] UtilMem:74 - End LoadConfig() Used Memory: 918382880 Bytes (1073741824)
+2025-11-12 22:26:22,938 [WARN] ThirdParty:779 - waiting for thirdparty lock release [change project]
+2025-11-12 22:26:22,938 [INFO] ThirdParty:781 - entering critical section [change project]
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.8.2
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.2
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.2.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC12 1.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2025-11-12 22:26:22,938 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.8.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.4.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.20
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 1.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.2.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.3.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2025-11-12 22:26:22,954 [INFO] ThirdParty:787 - exiting critical section [change project]
+2025-11-12 22:26:23,266 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-12 22:26:23,266 [INFO] PinOutPanel:1463 - setPackage(STM32F103C6Ux,UFQFPN48)
+2025-11-12 22:26:23,778 [INFO] UtilMem:74 - Before build in PCC Used Memory: 922440880 Bytes (1073741824)
+2025-11-12 22:26:24,590 [INFO] UtilMem:74 - After build in PCC Used Memory: 914865176 Bytes (1073741824)
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,606 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-12 22:26:24,762 [INFO] OpenFileManager:333 - Restore cursor
+2025-11-12 22:26:25,106 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 903077256 Bytes (1073741824)
+2025-11-12 22:26:25,200 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 915965976 Bytes (1073741824)
+2025-11-12 22:26:25,626 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: NVIC
+2025-11-12 22:26:25,626 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: SYS
+2025-11-12 22:26:25,626 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: RCC
+2025-11-12 22:26:25,626 [INFO] CodeGenerator:663 - code generatio: config db path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\
+2025-11-12 22:26:26,158 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\license.tmp_save
+2025-11-12 22:26:26,643 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\license.tmp
+2025-11-12 22:26:26,893 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_it.c_save
+2025-11-12 22:26:27,096 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_it.c
+2025-11-12 22:26:27,111 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_it.h_save
+2025-11-12 22:26:27,252 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_it.h
+2025-11-12 22:26:27,283 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_hal_msp.c_save
+2025-11-12 22:26:27,486 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_hal_msp.c
+2025-11-12 22:26:27,500 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\system.tmp_save
+2025-11-12 22:26:27,610 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\system.tmp
+2025-11-12 22:26:27,641 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_hal_conf.h_save
+2025-11-12 22:26:27,750 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_hal_conf.h
+2025-11-12 22:26:27,829 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\main.h_save
+2025-11-12 22:26:27,954 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\main.h
+2025-11-12 22:26:27,969 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\main.c_save
+2025-11-12 22:26:28,110 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\main.c
+2025-11-12 22:26:30,041 [INFO] ProjectBuilder:2578 - Time for Copy HAL[1] : 113mS.
+2025-11-12 22:26:30,057 [INFO] ProjectBuilder:3622 - Project Generator version: 3.14.1
+2025-11-12 22:26:30,814 [INFO] ConfigFileManager:1271 - The Die is : DIE412
+2025-11-12 22:26:30,867 [INFO] ApiDbMcu:468 - Load IP Config File for FATFS
+2025-11-12 22:26:30,913 [INFO] ApiDbMcu:468 - Load IP Config File for FREERTOS
+2025-11-12 22:26:30,960 [INFO] ApiDbMcu:468 - Load IP Config File for USB_DEVICE
+2025-11-12 22:26:37,006 [INFO] ProjectBuilder:3789 - Time for Generating toolchain IDE Files: 6949mS.
+2025-11-12 22:26:37,021 [INFO] ProjectBuilder:2457 - Time for Copy CMSIS : 0mS.
+2025-11-12 22:26:37,021 [INFO] ProjectBuilder:2457 - Time for Copy CMSIS : 0mS.
+2025-11-12 22:26:37,788 [INFO] McuFinderGlobals:52 - Set McuFinderConnectedMode to true
+2025-11-12 22:26:37,788 [INFO] ApiDb:276 - Save user favorites file C:\Users\hi/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-11-12 22:26:37,788 [INFO] ApiDb:280 - User favorites MCUs=[]
+2025-11-12 22:35:13,845 [INFO] NvicIntPanel:96 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,450x121,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-11-12 22:35:21,621 [INFO] NvicIntPanel:96 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-11-12 22:35:21,814 [INFO] NvicIntPanel:96 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-11-12 22:36:57,930 [INFO] NvicIntPanel:96 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-11-12 22:36:58,149 [INFO] NvicIntPanel:96 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-11-12 22:37:18,609 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,256 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,263 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,264 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,264 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,265 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,265 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,265 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,265 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,266 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,266 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,276 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,336 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,338 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,338 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,338 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,339 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,339 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,339 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,339 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,339 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,340 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:37:39,348 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:44:57,457 [INFO] NvicIntPanel:96 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,450x140,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-11-12 22:45:03,181 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:03,186 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-12 22:45:07,541 [INFO] NvicIntPanel:96 - NVIC parent = com.st.microxplorer.plugins.ip.nvic.MultiNvicIntPanel[,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2025-11-12 22:45:22,241 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 879332312 Bytes (1073741824)
+2025-11-12 22:45:23,863 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 901244328 Bytes (1073741824)
+2025-11-12 22:45:26,711 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 925082864 Bytes (1073741824)
+2025-11-12 22:45:27,348 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: NVIC
+2025-11-12 22:45:27,348 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: SYS
+2025-11-12 22:45:27,349 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: GPIO
+2025-11-12 22:45:27,349 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: ADC
+2025-11-12 22:45:27,349 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: USART
+2025-11-12 22:45:27,349 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: RCC
+2025-11-12 22:45:27,349 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: TIM1_8F1
+2025-11-12 22:45:27,350 [INFO] CodeGenerator:663 - code generatio: config db path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\
+2025-11-12 22:45:27,913 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\license.tmp_save
+2025-11-12 22:45:28,026 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\license.tmp
+2025-11-12 22:45:28,106 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\gpio.tmp_save
+2025-11-12 22:45:28,251 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\gpio.tmp
+2025-11-12 22:45:28,825 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_it.c_save
+2025-11-12 22:45:29,006 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_it.c
+2025-11-12 22:45:29,017 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_it.h_save
+2025-11-12 22:45:29,162 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_it.h
+2025-11-12 22:45:29,196 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_hal_msp.c_save
+2025-11-12 22:45:29,453 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_hal_msp.c
+2025-11-12 22:45:29,457 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\system.tmp_save
+2025-11-12 22:45:29,559 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\system.tmp
+2025-11-12 22:45:29,592 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_hal_conf.h_save
+2025-11-12 22:45:29,758 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_hal_conf.h
+2025-11-12 22:45:29,810 [WARN] IPConfigManager:3148 - IP not found : TIM
+2025-11-12 22:45:29,812 [WARN] CodeGenerator:3268 - IP not found : null
+2025-11-12 22:45:29,842 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\main.h_save
+2025-11-12 22:45:29,989 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\main.h
+2025-11-12 22:45:30,007 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\main.c_save
+2025-11-12 22:45:30,224 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\main.c
+2025-11-12 22:45:32,356 [INFO] ProjectBuilder:2578 - Time for Copy HAL[1] : 126mS.
+2025-11-12 22:45:32,364 [INFO] ProjectBuilder:3622 - Project Generator version: 3.14.1
+2025-11-12 22:45:34,182 [INFO] ConfigFileManager:1271 - The Die is : DIE412
+2025-11-12 22:45:39,696 [INFO] ProjectBuilder:3789 - Time for Generating toolchain IDE Files: 7332mS.
+2025-11-12 22:45:39,696 [INFO] ProjectBuilder:2457 - Time for Copy CMSIS : 0mS.
+2025-11-12 22:45:39,700 [INFO] ProjectBuilder:2457 - Time for Copy CMSIS : 0mS.
+2025-11-13 07:48:46,998 [INFO] Activator:177 - 
+
+
+2025-11-13 07:48:47,001 [INFO] Activator:178 - !SESSION log4j initialized
+2025-11-13 07:53:49,232 [INFO] McuFinderGlobals:39 - Set McuFinder mode to 2 (CubeIDE integrated)
+2025-11-13 07:53:49,520 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111
+2025-11-13 07:53:49,538 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/
+2025-11-13 07:53:49,544 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/boardmanager/
+2025-11-13 07:53:49,545 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:49,545 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:49,549 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:49,558 [INFO] DbMcusAds:119 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,560 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,563 [INFO] DbMcusJson:64 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,564 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,566 [INFO] DbBoardsJson:57 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,600 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-13 07:53:49,603 [INFO] DbExamplesSqlite:767 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,757 [INFO] RulesReader:57 - Compatibility file has been processed (242 Rules)
+2025-11-13 07:53:49,893 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/
+2025-11-13 07:53:49,895 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/boardmanager/
+2025-11-13 07:53:49,929 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:49,929 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:49,930 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:49,930 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,930 [INFO] DbMcusAds:119 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,931 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,931 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,931 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,931 [INFO] DbMcusJson:64 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,932 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,932 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,932 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,932 [INFO] DbBoardsJson:57 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:49,932 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,933 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,933 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-13 07:53:49,933 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:49,933 [INFO] DbExamplesSqlite:767 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:50,035 [INFO] MainPanel:214 - HeapMemory: 977272832
+2025-11-13 07:53:50,164 [INFO] DbMcusXml:74 - Set database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/
+2025-11-13 07:53:50,164 [INFO] DbBoardsPdsc:56 - Set plugin database path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/boardmanager/
+2025-11-13 07:53:50,165 [INFO] DbMcus:258 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:50,165 [INFO] DbBoards:264 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:50,165 [INFO] DbExamples:333 - Set plugin images path to: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/plugins/mcufinder/images/
+2025-11-13 07:53:50,166 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,166 [INFO] DbMcusAds:119 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:50,166 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,167 [INFO] DbMcusDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:50,167 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,167 [INFO] DbMcusJson:64 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:50,167 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,167 [INFO] DbBoardsDocs:110 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:50,168 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,168 [INFO] DbBoardsJson:57 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:50,168 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,168 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,169 [INFO] CrossReferenceDbSqlite:196 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/cs/
+2025-11-13 07:53:50,169 [WARN] DbFile:35 - Overriding database path with different value: C:\Users\hi\.stmcufinder\plugins\mcufinder/ => C:\Users\hi\.stmcufinder\plugins\mcufinder
+2025-11-13 07:53:50,169 [INFO] DbExamplesSqlite:767 - Set database path to: C:\Users\hi\.stmcufinder\plugins\mcufinder//mcu/
+2025-11-13 07:53:50,195 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111
+2025-11-13 07:53:50,197 [INFO] PluginManage:188 - Search for loadable plugins [exclusion list=, ]
+2025-11-13 07:53:50,199 [INFO] PluginManage:302 - Check plugin analytics
+2025-11-13 07:53:55,166 [INFO] AnalyticsPlugin:257 - Accepted Software Licenses: 
+2025-11-13 07:53:55,166 [INFO] AnalyticsPlugin:259 - Accepted CMSIS Pack Licenses: 
+2025-11-13 07:53:55,167 [INFO] AnalyticsPlugin:261 - Accepted Firmware Licenses: 
+2025-11-13 07:53:55,169 [INFO] PluginManage:352 - Loaded plugin analytics (category:tool,tabindex:-1)
+2025-11-13 07:53:55,169 [INFO] PluginManage:302 - Check plugin clock
+2025-11-13 07:53:55,208 [INFO] PluginManage:352 - Loaded plugin clock (category:base,tabindex:2)
+2025-11-13 07:53:55,208 [INFO] PluginManage:302 - Check plugin ddr
+2025-11-13 07:53:55,212 [INFO] PluginManage:352 - Loaded plugin ddr (category:tool,tabindex:6)
+2025-11-13 07:53:55,212 [INFO] PluginManage:302 - Check plugin filemanager
+2025-11-13 07:53:55,412 [INFO] PluginManage:352 - Loaded plugin filemanager (category:base,tabindex:10)
+2025-11-13 07:53:55,412 [INFO] PluginManage:302 - Check plugin ipmanager
+2025-11-13 07:53:55,426 [INFO] PluginManage:352 - Loaded plugin ipmanager (category:base,tabindex:5)
+2025-11-13 07:53:55,426 [INFO] PluginManage:302 - Check plugin pinoutandconfiguration
+2025-11-13 07:53:55,458 [INFO] PluginManage:352 - Loaded plugin pinoutandconfiguration (category:base,tabindex:1)
+2025-11-13 07:53:55,458 [INFO] PluginManage:302 - Check plugin pinoutconfig
+2025-11-13 07:53:55,519 [INFO] PluginManage:352 - Loaded plugin pinoutconfig (category:base,tabindex:0)
+2025-11-13 07:53:55,520 [INFO] PluginManage:302 - Check plugin power
+2025-11-13 07:53:55,555 [INFO] PluginManage:352 - Loaded plugin power (category:power,tabindex:4)
+2025-11-13 07:53:55,556 [INFO] PluginManage:302 - Check plugin projectmanager
+2025-11-13 07:53:55,583 [INFO] PluginManage:352 - Loaded plugin projectmanager (category:projectmanager,tabindex:3)
+2025-11-13 07:53:55,584 [INFO] PluginManage:302 - Check plugin thirdparty
+2025-11-13 07:53:55,995 [WARN] IntegrityCheckThread:78 - waiting for thirdparty lock release [integrity check]
+2025-11-13 07:53:55,996 [INFO] IntegrityCheckThread:80 - entering critical section [integrity check]
+2025-11-13 07:53:55,996 [INFO] PluginManage:352 - Loaded plugin thirdparty (category:base,tabindex:-1)
+2025-11-13 07:53:55,996 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [1/15]
+2025-11-13 07:53:55,997 [INFO] PluginManage:302 - Check plugin tools
+2025-11-13 07:53:56,127 [INFO] PluginManage:352 - Loaded plugin tools (category:base,tabindex:7)
+2025-11-13 07:53:56,128 [INFO] PluginManage:302 - Check plugin tutovideos
+2025-11-13 07:53:56,525 [INFO] PluginManage:352 - Loaded plugin tutovideos (category:base,tabindex:-1)
+2025-11-13 07:53:56,525 [INFO] PluginManage:302 - Check plugin updater
+2025-11-13 07:53:56,545 [INFO] PluginManage:352 - Loaded plugin updater (category:base,tabindex:12)
+2025-11-13 07:53:56,546 [INFO] PluginManage:275 - PluginManage : Loaded plugins [13]
+2025-11-13 07:53:56,826 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-13 07:53:56,984 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:56,984 [INFO] PluginManager:213 - loadIPPluginJar : add adc
+2025-11-13 07:53:57,080 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,080 [INFO] PluginManager:213 - loadIPPluginJar : add aes
+2025-11-13 07:53:57,188 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,188 [INFO] PluginManager:213 - loadIPPluginJar : add can
+2025-11-13 07:53:57,263 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,263 [INFO] PluginManager:213 - loadIPPluginJar : add comp
+2025-11-13 07:53:57,345 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,345 [INFO] PluginManager:213 - loadIPPluginJar : add cryp
+2025-11-13 07:53:57,436 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,437 [INFO] PluginManager:213 - loadIPPluginJar : add dfsdm
+2025-11-13 07:53:57,470 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,470 [INFO] PluginManager:213 - loadIPPluginJar : add dma
+2025-11-13 07:53:57,588 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,588 [INFO] PluginManager:213 - loadIPPluginJar : add dma3
+2025-11-13 07:53:57,658 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,659 [INFO] PluginManager:213 - loadIPPluginJar : add fatfs
+2025-11-13 07:53:57,787 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,787 [INFO] PluginManager:213 - loadIPPluginJar : add fmc
+2025-11-13 07:53:57,816 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,816 [INFO] PluginManager:213 - loadIPPluginJar : add freertos
+2025-11-13 07:53:57,885 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:57,885 [INFO] PluginManager:213 - loadIPPluginJar : add genericplugin
+2025-11-13 07:53:58,100 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,100 [INFO] PluginManager:213 - loadIPPluginJar : add gfxmmu
+2025-11-13 07:53:58,404 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,404 [INFO] PluginManager:213 - loadIPPluginJar : add gic
+2025-11-13 07:53:58,436 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,437 [INFO] PluginManager:213 - loadIPPluginJar : add gpio
+2025-11-13 07:53:58,602 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,603 [INFO] PluginManager:213 - loadIPPluginJar : add gtzc
+2025-11-13 07:53:58,685 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,685 [INFO] PluginManager:213 - loadIPPluginJar : add hash
+2025-11-13 07:53:58,823 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,824 [INFO] PluginManager:213 - loadIPPluginJar : add i2c
+2025-11-13 07:53:58,931 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,931 [INFO] PluginManager:213 - loadIPPluginJar : add i2s
+2025-11-13 07:53:58,953 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:58,954 [INFO] PluginManager:213 - loadIPPluginJar : add ipddr
+2025-11-13 07:53:59,008 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [2/15]
+2025-11-13 07:53:59,167 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,167 [INFO] PluginManager:213 - loadIPPluginJar : add linkedlist
+2025-11-13 07:53:59,276 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,277 [INFO] PluginManager:213 - loadIPPluginJar : add lorawan
+2025-11-13 07:53:59,380 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,380 [INFO] PluginManager:213 - loadIPPluginJar : add ltdc
+2025-11-13 07:53:59,405 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,405 [INFO] PluginManager:213 - loadIPPluginJar : add mdma
+2025-11-13 07:53:59,428 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,428 [INFO] PluginManager:213 - loadIPPluginJar : add nvic
+2025-11-13 07:53:59,532 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,532 [INFO] PluginManager:213 - loadIPPluginJar : add opamp
+2025-11-13 07:53:59,692 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,692 [INFO] PluginManager:213 - loadIPPluginJar : add openamp
+2025-11-13 07:53:59,808 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,808 [INFO] PluginManager:213 - loadIPPluginJar : add pdm2pcm
+2025-11-13 07:53:59,835 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,842 [INFO] PluginManager:213 - loadIPPluginJar : add plateformsettings
+2025-11-13 07:53:59,915 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,915 [INFO] PluginManager:213 - loadIPPluginJar : add quadspi
+2025-11-13 07:53:59,939 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:53:59,940 [INFO] PluginManager:213 - loadIPPluginJar : add resmgrutility
+2025-11-13 07:54:00,067 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,067 [INFO] PluginManager:213 - loadIPPluginJar : add sai
+2025-11-13 07:54:00,169 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,169 [INFO] PluginManager:213 - loadIPPluginJar : add spi
+2025-11-13 07:54:00,300 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,301 [INFO] PluginManager:213 - loadIPPluginJar : add stm32_wpan
+2025-11-13 07:54:00,376 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,376 [INFO] PluginManager:213 - loadIPPluginJar : add tim
+2025-11-13 07:54:00,522 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,522 [INFO] PluginManager:213 - loadIPPluginJar : add touchsensing
+2025-11-13 07:54:00,594 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,594 [INFO] PluginManager:213 - loadIPPluginJar : add tracer_emb
+2025-11-13 07:54:00,670 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,670 [INFO] PluginManager:213 - loadIPPluginJar : add ts
+2025-11-13 07:54:00,743 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,744 [INFO] PluginManager:213 - loadIPPluginJar : add tsc
+2025-11-13 07:54:00,814 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,814 [INFO] PluginManager:213 - loadIPPluginJar : add ucpd
+2025-11-13 07:54:00,929 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:00,929 [INFO] PluginManager:213 - loadIPPluginJar : add usart
+2025-11-13 07:54:01,165 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:01,166 [INFO] PluginManager:213 - loadIPPluginJar : add usbx
+2025-11-13 07:54:01,636 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-13 07:54:01,842 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-13 07:54:01,862 [INFO] DbMcusAds:47 - JSON generation date=Mon Nov 10 17:43:01 ICT 2025 (1762771381096)
+2025-11-13 07:54:01,863 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-13 07:54:01,923 [WARN] DetailPanel:314 - Failed to get advertising image, set to default
+2025-11-13 07:54:02,010 [INFO] ThirdPartyUpdaterWithRetryManager:66 - Updater plugin not ready yet. [3/15]
+2025-11-13 07:54:02,100 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-13 07:54:02,103 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-13 07:54:02,104 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-13 07:54:02,104 [WARN] DetailPanel:314 - Failed to get advertising image, set to default
+2025-11-13 07:54:02,106 [FATAL] Updater:294 - Updater called before beeing initialized
+2025-11-13 07:54:02,223 [ERROR] Updater:1075 - MainUpdater not yet initialized. External WinMGr cannot be set.
+2025-11-13 07:54:02,242 [INFO] Updater:1012 - Updater Version found : 6.3.0
+2025-11-13 07:54:02,276 [INFO] ApplicationProperties:181 - Using Application install path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111
+2025-11-13 07:54:03,050 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-13 07:54:03,052 [INFO] MainUpdater:265 - Updater Check For Update Now.
+2025-11-13 07:54:03,053 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-13 07:54:03,488 [INFO] CheckServerUpdateThread:112 - End of CheckServer Thread
+2025-11-13 07:54:03,564 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-13 07:54:03,587 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-13 07:54:04,025 [INFO] MicroXplorer:448 - Change Database Path : 
+2025-11-13 07:54:04,026 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-13 07:54:04,028 [WARN] ThirdParty:813 - waiting for thirdparty lock release [close project]
+2025-11-13 07:54:05,326 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENVWB1.1.4.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,384 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-ATR-ASTRA1.2.0.2
+2025-11-13 07:54:05,404 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-SMBUS.2.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,421 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST60.1.0.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,509 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F7.1.1.0
+2025-11-13 07:54:05,538 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENV1.5.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,559 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\WES.I-CUBE-Cesium.1.4.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,586 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Infineon.AIROC-Wi-Fi-Bluetooth-STM32.1.7.1.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,643 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7.3.4.0
+2025-11-13 07:54:05,671 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-DISPLAY.3.0.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,694 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC10.1.0.0
+2025-11-13 07:54:05,717 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST60.1.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,736 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\emotas.I-CUBE-CANOPEN.1.3.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,757 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.1.0
+2025-11-13 07:54:05,788 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STBOX1.2.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,804 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-SMARTAG2.1.2.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,821 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-FLIGHT1.5.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,871 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-13 07:54:05,873 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-13 07:54:05,876 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-13 07:54:05,879 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-13 07:54:05,879 [INFO] LogOutputStream:76 - [STDOUT_REDIRECT] 1 : Invalid condition id : UX_CORESTACK_Condition cause : null
+2025-11-13 07:54:05,889 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WL.2.0.0
+2025-11-13 07:54:05,918 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-MOTENV1.5.0.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:05,947 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE2.3.3.0
+2025-11-13 07:54:05,970 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Avnet-IOTCONNECT.X-CUBE-iotc-st67-sdk.1.0.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:06,002 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC9.1.0.0
+2025-11-13 07:54:06,034 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSL.5.8.2
+2025-11-13 07:54:06,108 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-BLE1.7.1.0
+2025-11-13 07:54:06,134 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfMQTT.1.19.2
+2025-11-13 07:54:06,168 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-EEPRMA1.5.2.0
+2025-11-13 07:54:06,197 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:06,249 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G0.1.1.0
+2025-11-13 07:54:06,275 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SAFEA1.1.2.2
+2025-11-13 07:54:06,300 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC4.3.0.0
+2025-11-13 07:54:06,319 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\EmbeddedOffice.I-CUBE-FS-RTOS.1.0.1.pdsc: PDSC version is not supported
+2025-11-13 07:54:06,340 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-WB05N.2.0.0
+2025-11-13 07:54:06,363 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfTPM.3.8.0
+2025-11-13 07:54:06,383 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-TCPP.4.2.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:06,400 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\RealThread.X-CUBE-RT-Thread_Nano.4.1.1.pdsc: PDSC version is not supported
+2025-11-13 07:54:06,419 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.FP-ATR-SIGFOX1.3.2.0
+2025-11-13 07:54:06,438 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\ITTIA_DB.I-CUBE-ITTIADB.8.9.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:06,458 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ST67W61.1.0.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:06,488 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AI.10.2.0
+2025-11-13 07:54:06,571 [WARN] PackLoader:238 - Cannot read IP mode file for SEGGER.I-CUBE-embOS.1.3.1
+2025-11-13 07:54:06,700 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ALGOBUILD.1.4.0
+2025-11-13 07:54:06,827 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-MEMS1.11.3.0
+2025-11-13 07:54:07,238 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-PM33A1.1.0.0
+2025-11-13 07:54:07,298 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-F4.1.1.0
+2025-11-13 07:54:07,334 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Avnet-IotConnect.X-CUBE-IoTC-DA16k-PMOD.1.0.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:07,356 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-ISPU.2.1.0
+2025-11-13 07:54:07,390 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-IPS.3.2.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:07,421 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC12.1.0.0
+2025-11-13 07:54:07,489 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L5.2.0.0
+2025-11-13 07:54:07,523 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC6.3.1.0
+2025-11-13 07:54:07,552 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-FREERTOS.1.3.1.pdsc: PDSC version is not supported
+2025-11-13 07:54:07,576 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.26.0
+2025-11-13 07:54:07,594 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.FP-SNS-STAIOTCFT.1.0.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:07,616 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-DPower.1.3.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:07,676 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-13 07:54:07,677 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-L4.2.0.0
+2025-11-13 07:54:07,680 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-13 07:54:07,680 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-13 07:54:07,681 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : LAN8742 Phy interface Condition cause : null
+2025-11-13 07:54:07,708 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0
+2025-11-13 07:54:07,738 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-BLEMGR.4.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:07,789 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-13 07:54:07,789 [WARN] ConditionMgr:437 - getConditionDescription Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-13 07:54:07,793 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-WB.2.0.0
+2025-11-13 07:54:07,794 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-13 07:54:07,794 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-13 07:54:07,795 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-13 07:54:07,796 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-13 07:54:07,796 [WARN] ConditionMgr:1038 - genDependencies : Invalid condition id : UX DEVICE CLASS RTOS Condition cause : null
+2025-11-13 07:54:07,831 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-GNSS1.7.0.1
+2025-11-13 07:54:07,855 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-TOUCHGFX.4.25.0
+2025-11-13 07:54:07,875 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\quantropi.X-CUBE-qispace-sdk-base.2.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:07,909 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-SUBG2.5.0.0
+2025-11-13 07:54:07,982 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-H7RS.1.1.0
+2025-11-13 07:54:08,005 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\Cesanta.I-CUBE-Mongoose.7.13.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:08,057 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-AZRTOS-G4.2.0.0
+2025-11-13 07:54:08,083 [WARN] PackLoader:238 - Cannot read IP mode file for wolfSSL.I-CUBE-wolfSSH.1.4.20
+2025-11-13 07:54:08,105 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-NFC7.2.0.0
+2025-11-13 07:54:08,139 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-IPS.3.1.0.pdsc: PDSC version is not supported
+2025-11-13 07:54:08,157 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-ALS.1.0.2.pdsc: PDSC version is not supported
+2025-11-13 07:54:08,232 [WARN] PackLoader:238 - Cannot read IP mode file for STMicroelectronics.X-CUBE-STSE01.1.0.0
+2025-11-13 07:54:08,261 [WARN] PackLoader:238 - Cannot read IP mode file for portGmbH.I-Cube-SoM-uGOAL.1.1.0
+2025-11-13 07:54:08,292 [ERROR] Engine:463 - C:\Users\hi\.stm32cubemx\thirdparties\pdsc\STMicroelectronics.X-CUBE-TOF1.3.4.3.pdsc: PDSC version is not supported
+2025-11-13 07:54:08,292 [INFO] ThirdParty:915 - Integrity check success = true
+2025-11-13 07:54:08,293 [INFO] IntegrityCheckThread:94 - exiting critical section [integrity check]
+2025-11-13 07:54:08,293 [INFO] IntegrityCheckThread:97 - End integrity checks thread
+2025-11-13 07:54:08,293 [INFO] ThirdParty:815 - entering critical section [close project]
+2025-11-13 07:54:08,295 [INFO] ThirdParty:825 - exiting critical section [close project]
+2025-11-13 07:54:08,303 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-13 07:54:08,304 [INFO] UtilMem:74 - Begin LoadConfig() Used Memory: 879221304 Bytes (977272832)
+2025-11-13 07:54:08,305 [INFO] MicroXplorer:448 - Change Database Path : 
+2025-11-13 07:54:08,306 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-13 07:54:08,306 [INFO] OpenFileManager:313 - Change cursor
+2025-11-13 07:54:09,912 [INFO] Context:592 - Trying to add GPIOservice into a context  which must be forbidden
+2025-11-13 07:54:10,397 [WARN] ApiManager:304 - Cannot register API 'Board Extension:PM33A1' from pack STMicroelectronics.X-CUBE-PM33A1.1.0.0: no header file found
+2025-11-13 07:54:10,403 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC09A1' from pack STMicroelectronics.X-CUBE-NFC9.1.0.0: no header file found
+2025-11-13 07:54:10,413 [WARN] ApiManager:304 - Cannot register API 'Wireless:BlueNRG-MS' from pack STMicroelectronics.X-CUBE-BLE1.7.1.0: no header file found
+2025-11-13 07:54:10,416 [WARN] ApiManager:304 - Cannot register API 'Board Extension:EEPRMA2' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,416 [WARN] ApiManager:304 - Cannot register API 'Board Extension:PGEEZ1' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,416 [WARN] ApiManager:304 - Cannot register API 'Board Extension:EEICA1' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,417 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,417 [WARN] ApiManager:304 - Cannot register API 'Board Part:M95' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,417 [WARN] ApiManager:304 - Cannot register API 'Board Part:M95P32' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,417 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24256E-F' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,417 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24M01E-F' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,418 [WARN] ApiManager:304 - Cannot register API 'PGEEZ1:SPI' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,418 [WARN] ApiManager:304 - Cannot register API 'PGEEZ1:QDSPI' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 07:54:10,423 [WARN] ApiManager:304 - Cannot register API 'Board Extension:GNSS1A1' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-13 07:54:10,423 [WARN] ApiManager:304 - Cannot register API 'Board Support:Custom' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-13 07:54:10,424 [WARN] ApiManager:304 - Cannot register API 'Data Exchange:lib_gnss' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-13 07:54:10,426 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC12A1' from pack STMicroelectronics.X-CUBE-NFC12.1.0.0: no header file found
+2025-11-13 07:54:10,457 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC06A1' from pack STMicroelectronics.X-CUBE-NFC6.3.1.0: no header file found
+2025-11-13 07:54:10,457 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC08A1' from pack STMicroelectronics.X-CUBE-NFC6.3.1.0: no header file found
+2025-11-13 07:54:10,459 [INFO] RtosManager:484 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2025-11-13 07:54:10,459 [INFO] RtosManager:484 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2025-11-13 07:54:10,459 [INFO] RtosManager:484 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2025-11-13 07:54:10,460 [INFO] RtosManager:484 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2025-11-13 07:54:10,460 [WARN] ModelIntegratedComponent:181 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2025-11-13 07:54:10,462 [WARN] ApiManager:304 - Cannot register API 'Board Extension:STSAFEA1' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 07:54:10,462 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA110' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 07:54:10,462 [WARN] ApiManager:304 - Cannot register API 'Security:ST_Cryptolib' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 07:54:10,462 [WARN] ApiManager:304 - Cannot register API 'Security:MbedTLS' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 07:54:10,463 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC04A1' from pack STMicroelectronics.X-CUBE-NFC4.3.0.0: no header file found
+2025-11-13 07:54:10,470 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A1' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-13 07:54:10,470 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A2' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-13 07:54:10,470 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2915A1' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-13 07:54:10,478 [WARN] ApiManager:304 - Cannot register API 'Wireless:STM32WB05N' from pack STMicroelectronics.X-CUBE-WB05N.2.0.0: no header file found
+2025-11-13 07:54:10,485 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC07A1' from pack STMicroelectronics.X-CUBE-NFC7.2.0.0: no header file found
+2025-11-13 07:54:10,489 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC10A1' from pack STMicroelectronics.X-CUBE-NFC10.1.0.0: no header file found
+2025-11-13 07:54:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,494 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,495 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,495 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,495 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,495 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,495 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,495 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,495 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 07:54:10,497 [WARN] ApiManager:304 - Cannot register API 'Board Extension:GNSS1A1' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-13 07:54:10,497 [WARN] ApiManager:304 - Cannot register API 'Board Support:Custom' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-13 07:54:10,498 [WARN] ApiManager:304 - Cannot register API 'Data Exchange:lib_gnss' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-13 07:54:10,500 [WARN] ApiManager:304 - Cannot register API 'Board Extension:SAFEA1' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 07:54:10,500 [WARN] ApiManager:304 - Cannot register API 'Board Extension:ESE01A1' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 07:54:10,500 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA110' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 07:54:10,500 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA120' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 07:54:10,500 [WARN] ApiManager:304 - Cannot register API 'Security:STM32_Cryptographic' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 07:54:10,500 [WARN] ApiManager:304 - Cannot register API 'Security:STSELib' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 07:54:10,988 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS01A3' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-13 07:54:10,988 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS02A1' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-13 07:54:10,988 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS4A1' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-13 07:54:11,007 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A1' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-13 07:54:11,007 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A2' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-13 07:54:11,008 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2915A1' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-13 07:54:11,009 [WARN] ApiManager:304 - Cannot register API 'Wireless:BlueNRG-2' from pack STMicroelectronics.X-CUBE-BLE2.3.3.0: no header file found
+2025-11-13 07:54:15,285 [INFO] UtilMem:74 - End LoadConfig() Used Memory: 861355296 Bytes (977272832)
+2025-11-13 07:54:15,288 [INFO] DbMcusXml:100 - Load MCU database from C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\/mcu/families.xml
+2025-11-13 07:54:16,854 [INFO] DbMcusJson:93 - JSON generation date=Tue Nov 16 23:17:54 ICT 2021 (1637079474)
+2025-11-13 07:54:18,236 [INFO] DbMcus:175 - Found 1951 MCUs (1903 are supported by CubeMX, 1914 are visible in CubeMX)
+2025-11-13 07:54:18,237 [INFO] ApiDb:251 - Load user favorites file C:\Users\hi/.stm32cubeide/favorites.mcus.txt: 0 item(s)
+2025-11-13 07:54:18,237 [INFO] ApiDb:255 - User favorites MCUs=[]
+2025-11-13 07:54:18,238 [INFO] DbMcus:187 - Set 0 / 0 favorites MCUs
+2025-11-13 07:54:18,262 [WARN] ThirdParty:779 - waiting for thirdparty lock release [change project]
+2025-11-13 07:54:18,263 [INFO] ThirdParty:781 - entering critical section [change project]
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.8.2
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.2
+2025-11-13 07:54:18,263 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.2.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC12 1.0.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2025-11-13 07:54:18,264 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.8.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.4.0
+2025-11-13 07:54:18,265 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.20
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 1.0.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.2.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2025-11-13 07:54:18,266 [INFO] ThirdParty:967 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.3.0
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2025-11-13 07:54:18,267 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2025-11-13 07:54:18,268 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2025-11-13 07:54:18,268 [INFO] ThirdParty:787 - exiting critical section [change project]
+2025-11-13 07:54:18,855 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-13 07:54:18,882 [INFO] PinOutPanel:1463 - setPackage(STM32F103C6Ux,UFQFPN48)
+2025-11-13 07:54:19,962 [INFO] UtilMem:74 - Before build in PCC Used Memory: 1069025280 Bytes (1073741824)
+2025-11-13 07:54:22,019 [INFO] UtilMem:74 - After build in PCC Used Memory: 866884280 Bytes (1073741824)
+2025-11-13 07:54:22,060 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,060 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,060 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,061 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,061 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,061 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,061 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,061 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,061 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,062 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,062 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,063 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,063 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,063 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,064 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,064 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,064 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,065 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,065 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,066 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,066 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,070 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,071 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 07:54:22,308 [INFO] OpenFileManager:333 - Restore cursor
+2025-11-13 07:58:33,197 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 953507200 Bytes (1073741824)
+2025-11-13 07:58:34,547 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 826381064 Bytes (1073741824)
+2025-11-13 07:58:36,662 [INFO] UtilMem:74 - End SaveConfig() Used Memory: 865704712 Bytes (1073741824)
+2025-11-13 07:58:37,241 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: NVIC
+2025-11-13 07:58:37,241 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: SYS
+2025-11-13 07:58:37,241 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: GPIO
+2025-11-13 07:58:37,241 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: ADC
+2025-11-13 07:58:37,241 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: USART
+2025-11-13 07:58:37,241 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: RCC
+2025-11-13 07:58:37,241 [INFO] BlockDiagram:2740 - set Specific Code input for plugin: TIM1_8F1
+2025-11-13 07:58:37,242 [INFO] CodeGenerator:663 - code generatio: config db path: C:\ST\STM32CubeIDE_1.7.0\STM32CubeIDE\plugins\com.st.stm32cube.common.mx_6.3.0.202107141111\\db\
+2025-11-13 07:58:37,933 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\license.tmp_save
+2025-11-13 07:58:38,512 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\license.tmp
+2025-11-13 07:58:38,690 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\gpio.tmp_save
+2025-11-13 07:58:38,893 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\gpio.tmp
+2025-11-13 07:58:39,407 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_it.c_save
+2025-11-13 07:58:39,795 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_it.c
+2025-11-13 07:58:39,822 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_it.h_save
+2025-11-13 07:58:40,007 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_it.h
+2025-11-13 07:58:40,061 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_hal_msp.c_save
+2025-11-13 07:58:40,396 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\stm32f1xx_hal_msp.c
+2025-11-13 07:58:40,412 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\system.tmp_save
+2025-11-13 07:58:40,508 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\MXTmpFiles\system.tmp
+2025-11-13 07:58:40,552 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_hal_conf.h_save
+2025-11-13 07:58:40,700 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\stm32f1xx_hal_conf.h
+2025-11-13 07:58:40,745 [WARN] IPConfigManager:3148 - IP not found : TIM
+2025-11-13 07:58:40,746 [WARN] CodeGenerator:3268 - IP not found : null
+2025-11-13 07:58:40,790 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\main.h_save
+2025-11-13 07:58:41,001 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Inc\main.h
+2025-11-13 07:58:41,046 [INFO] CodeEngine:239 - oldGeneratedFile, D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\main.c_save
+2025-11-13 07:58:41,380 [INFO] CodeEngine:257 - Generated code: D:\destiny\Microprocessor_Lab\lab5\lab_5\Lab5\Core\Src\main.c
+2025-11-13 07:58:43,667 [INFO] ProjectBuilder:2578 - Time for Copy HAL[1] : 144mS.
+2025-11-13 07:58:43,673 [INFO] ProjectBuilder:3622 - Project Generator version: 3.14.1
+2025-11-13 07:58:44,458 [INFO] ConfigFileManager:1271 - The Die is : DIE412
+2025-11-13 07:58:44,502 [INFO] ApiDbMcu:468 - Load IP Config File for FATFS
+2025-11-13 07:58:44,553 [INFO] ApiDbMcu:468 - Load IP Config File for FREERTOS
+2025-11-13 07:58:44,609 [INFO] ApiDbMcu:468 - Load IP Config File for USB_DEVICE
+2025-11-13 07:58:52,367 [INFO] ProjectBuilder:3789 - Time for Generating toolchain IDE Files: 8694mS.
+2025-11-13 07:58:52,369 [INFO] ProjectBuilder:2457 - Time for Copy CMSIS : 1mS.
+2025-11-13 07:58:52,371 [INFO] ProjectBuilder:2457 - Time for Copy CMSIS : 0mS.
+2025-11-13 11:53:09,083 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-13 11:53:09,084 [INFO] MainUpdater:2671 - connection check result : 10
+2025-11-13 11:53:09,306 [INFO] MicroXplorer:448 - Change Database Path : 
+2025-11-13 11:53:09,307 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-13 11:53:09,307 [WARN] ThirdParty:813 - waiting for thirdparty lock release [close project]
+2025-11-13 11:53:09,307 [INFO] ThirdParty:815 - entering critical section [close project]
+2025-11-13 11:53:09,307 [INFO] ThirdParty:825 - exiting critical section [close project]
+2025-11-13 11:53:09,308 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-13 11:53:09,323 [INFO] UtilMem:74 - Begin LoadConfig() Used Memory: 937033520 Bytes (1073741824)
+2025-11-13 11:53:09,324 [INFO] MicroXplorer:448 - Change Database Path : 
+2025-11-13 11:53:09,325 [INFO] MicroXplorer:478 - Change Database Version : DB.6.0.30
+2025-11-13 11:53:09,325 [INFO] OpenFileManager:313 - Change cursor
+2025-11-13 11:53:09,352 [INFO] RulesReader:57 - Compatibility file has been processed (242 Rules)
+2025-11-13 11:53:10,167 [INFO] Context:592 - Trying to add GPIOservice into a context  which must be forbidden
+2025-11-13 11:53:10,437 [WARN] ApiManager:304 - Cannot register API 'Board Extension:PM33A1' from pack STMicroelectronics.X-CUBE-PM33A1.1.0.0: no header file found
+2025-11-13 11:53:10,438 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC09A1' from pack STMicroelectronics.X-CUBE-NFC9.1.0.0: no header file found
+2025-11-13 11:53:10,443 [WARN] ApiManager:304 - Cannot register API 'Wireless:BlueNRG-MS' from pack STMicroelectronics.X-CUBE-BLE1.7.1.0: no header file found
+2025-11-13 11:53:10,445 [WARN] ApiManager:304 - Cannot register API 'Board Extension:EEPRMA2' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,445 [WARN] ApiManager:304 - Cannot register API 'Board Extension:PGEEZ1' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,445 [WARN] ApiManager:304 - Cannot register API 'Board Extension:EEICA1' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,446 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,446 [WARN] ApiManager:304 - Cannot register API 'Board Part:M95' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,446 [WARN] ApiManager:304 - Cannot register API 'Board Part:M95P32' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,446 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24256E-F' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,446 [WARN] ApiManager:304 - Cannot register API 'Board Part:M24M01E-F' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,447 [WARN] ApiManager:304 - Cannot register API 'PGEEZ1:SPI' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,447 [WARN] ApiManager:304 - Cannot register API 'PGEEZ1:QDSPI' from pack STMicroelectronics.X-CUBE-EEPRMA1.5.2.0: no header file found
+2025-11-13 11:53:10,451 [WARN] ApiManager:304 - Cannot register API 'Board Extension:GNSS1A1' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-13 11:53:10,451 [WARN] ApiManager:304 - Cannot register API 'Board Support:Custom' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-13 11:53:10,452 [WARN] ApiManager:304 - Cannot register API 'Data Exchange:lib_gnss' from pack STMicroelectronics.X-CUBE-GNSS1.7.0.1: no header file found
+2025-11-13 11:53:10,454 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC12A1' from pack STMicroelectronics.X-CUBE-NFC12.1.0.0: no header file found
+2025-11-13 11:53:10,462 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC06A1' from pack STMicroelectronics.X-CUBE-NFC6.3.1.0: no header file found
+2025-11-13 11:53:10,462 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC08A1' from pack STMicroelectronics.X-CUBE-NFC6.3.1.0: no header file found
+2025-11-13 11:53:10,464 [INFO] RtosManager:484 - Registered RTOS mode: class=CMSIS, group=RTOS, mode=CMSIS_V1, owner=FREERTOS
+2025-11-13 11:53:10,464 [INFO] RtosManager:484 - Registered RTOS mode: class=CMSIS, group=RTOS2, mode=CMSIS_V2, owner=FREERTOS
+2025-11-13 11:53:10,464 [INFO] RtosManager:484 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V1, owner=FREERTOS
+2025-11-13 11:53:10,464 [INFO] RtosManager:484 - Registered RTOS mode: class=RTOS, group=Core, mode=CMSIS_V2, owner=FREERTOS
+2025-11-13 11:53:10,464 [WARN] ModelIntegratedComponent:181 - Missing modes for component STMicroelectronics:FreeRTOS:0.0.1:STMicroelectronics:RTOS:FreeRTOS:Core:::10.2.0:
+2025-11-13 11:53:10,467 [WARN] ApiManager:304 - Cannot register API 'Board Extension:STSAFEA1' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 11:53:10,467 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA110' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 11:53:10,467 [WARN] ApiManager:304 - Cannot register API 'Security:ST_Cryptolib' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 11:53:10,468 [WARN] ApiManager:304 - Cannot register API 'Security:MbedTLS' from pack STMicroelectronics.X-CUBE-SAFEA1.1.2.2: no header file found
+2025-11-13 11:53:10,469 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC04A1' from pack STMicroelectronics.X-CUBE-NFC4.3.0.0: no header file found
+2025-11-13 11:53:10,477 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A1' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-13 11:53:10,477 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A2' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-13 11:53:10,477 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2915A1' from pack STMicroelectronics.X-CUBE-SUBG2.5.0.0: no header file found
+2025-11-13 11:53:10,482 [WARN] ApiManager:304 - Cannot register API 'Wireless:STM32WB05N' from pack STMicroelectronics.X-CUBE-WB05N.2.0.0: no header file found
+2025-11-13 11:53:10,486 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC07A1' from pack STMicroelectronics.X-CUBE-NFC7.2.0.0: no header file found
+2025-11-13 11:53:10,487 [WARN] ApiManager:304 - Cannot register API 'Board Extension:NFC10A1' from pack STMicroelectronics.X-CUBE-NFC10.1.0.0: no header file found
+2025-11-13 11:53:10,487 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,487 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,488 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,489 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,489 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,489 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,489 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,490 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,490 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,490 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,490 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,490 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,491 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,491 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,491 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,491 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,491 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,492 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,493 [WARN] ModelIntegratedComponent:60 - No mode defined for component null
+2025-11-13 11:53:10,494 [WARN] ApiManager:304 - Cannot register API 'Board Extension:GNSS1A1' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-13 11:53:10,494 [WARN] ApiManager:304 - Cannot register API 'Board Support:Custom' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-13 11:53:10,494 [WARN] ApiManager:304 - Cannot register API 'Data Exchange:lib_gnss' from pack STMicroelectronics.X-CUBE-GNSS1.7.1.0: no header file found
+2025-11-13 11:53:10,495 [WARN] ApiManager:304 - Cannot register API 'Board Extension:SAFEA1' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 11:53:10,496 [WARN] ApiManager:304 - Cannot register API 'Board Extension:ESE01A1' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 11:53:10,496 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA110' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 11:53:10,496 [WARN] ApiManager:304 - Cannot register API 'Board Part:STSAFEA120' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 11:53:10,496 [WARN] ApiManager:304 - Cannot register API 'Security:STM32_Cryptographic' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 11:53:10,496 [WARN] ApiManager:304 - Cannot register API 'Security:STSELib' from pack STMicroelectronics.X-CUBE-STSE01.1.0.0: no header file found
+2025-11-13 11:53:10,957 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS01A3' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-13 11:53:10,958 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS02A1' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-13 11:53:10,958 [WARN] ApiManager:304 - Cannot register API 'Board Extension:IKS4A1' from pack STMicroelectronics.X-CUBE-MEMS1.11.3.0: no header file found
+2025-11-13 11:53:10,971 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A1' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-13 11:53:10,971 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2868A2' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-13 11:53:10,971 [WARN] ApiManager:304 - Cannot register API 'Board Extension:S2915A1' from pack STMicroelectronics.X-CUBE-SFXS2LP1.4.0.0: no header file found
+2025-11-13 11:53:10,972 [WARN] ApiManager:304 - Cannot register API 'Wireless:BlueNRG-2' from pack STMicroelectronics.X-CUBE-BLE2.3.3.0: no header file found
+2025-11-13 11:53:17,193 [INFO] UtilMem:74 - End LoadConfig() Used Memory: 948435168 Bytes (1073741824)
+2025-11-13 11:53:17,194 [WARN] ThirdParty:779 - waiting for thirdparty lock release [change project]
+2025-11-13 11:53:17,195 [INFO] ThirdParty:781 - entering critical section [change project]
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-PM33A1 1.0.0
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC9 1.0.0
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 2.0.0
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F4 1.1.0
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-ASTRA1 2.0.2
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSL 5.8.2
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE1 7.1.0
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfMQTT 1.19.2
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 3.0.0
+2025-11-13 11:53:17,195 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ISPU 2.1.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-EEPRMA1 5.2.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WB 2.0.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.0.1
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC12 1.0.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-F7 1.1.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L5 2.0.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.25.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 2.0.0
+2025-11-13 11:53:17,196 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC6 3.1.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FreeRTOS 0.0.1
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G0 1.1.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SAFEA1 1.2.2
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC4 3.0.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SUBG2 5.0.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7RS 1.1.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.0.3
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_HOST 1.0.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-G4 2.0.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-WB05N 2.0.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.1.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.3.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfTPM 3.8.0
+2025-11-13 11:53:17,197 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-H7 3.4.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :wolfSSL I-CUBE-wolfSSH 1.4.20
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC7 2.0.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics FP-ATR-SIGFOX1 3.2.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-NFC10 1.0.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics HAL Drivers 0.0.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.16.2
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics MBEDTLS 2.14.1
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-GNSS1 7.1.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-TOUCHGFX 4.26.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-STSE01 1.0.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :portGmbH I-Cube-SoM-uGOAL 1.1.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AI 10.2.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-WL 2.0.0
+2025-11-13 11:53:17,198 [INFO] ThirdParty:967 - CMSIS Pack Vendor :SEGGER I-CUBE-embOS 1.3.1
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-ALGOBUILD 1.4.0
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-MEMS1 11.3.0
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics USB_DEVICE 1.0.0
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-AZRTOS-L4 2.0.0
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics ThreadX 0.0.2
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics lwIP 2.1.2
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-SFXS2LP1 4.0.0
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics X-CUBE-BLE2 3.3.0
+2025-11-13 11:53:17,199 [INFO] ThirdParty:967 - CMSIS Pack Vendor :STMicroelectronics PDM2PCM 3.2.0
+2025-11-13 11:53:17,199 [INFO] ThirdParty:787 - exiting critical section [change project]
+2025-11-13 11:53:17,396 [INFO] PinOutPanel:1463 - setPackage(No Configuration,No Configuration)
+2025-11-13 11:53:17,397 [INFO] PinOutPanel:1463 - setPackage(STM32F103C6Ux,UFQFPN48)
+2025-11-13 11:53:17,755 [INFO] UtilMem:74 - Before build in PCC Used Memory: 936972752 Bytes (1073741824)
+2025-11-13 11:53:18,105 [INFO] UtilMem:74 - After build in PCC Used Memory: 959473232 Bytes (1073741824)
+2025-11-13 11:53:18,125 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,125 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,126 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,126 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,126 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,126 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,126 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,126 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,127 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,127 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,127 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,127 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,128 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,128 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,128 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,129 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,129 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,130 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,130 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,131 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,131 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,132 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,133 [INFO] IPUIPlugin:74 - create IPUIPlugin
+2025-11-13 11:53:18,168 [INFO] OpenFileManager:333 - Restore cursor
+2025-11-13 11:53:40,703 [INFO] ADCParametersView:103 -                Rank 1 : false
+2025-11-14 07:15:49,034 [INFO] Activator:177 - 
+
+
+2025-11-14 07:15:49,049 [INFO] Activator:178 - !SESSION log4j initialized
+2025-11-16 22:18:08,790 [INFO] Activator:177 - 
+
+
+2025-11-16 22:18:08,793 [INFO] Activator:178 - !SESSION log4j initialized
+2025-11-17 09:57:22,903 [INFO] Activator:177 - 
+
+
+2025-11-17 09:57:22,912 [INFO] Activator:178 - !SESSION log4j initialized
